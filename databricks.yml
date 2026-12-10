@@ -1,10 +1,10 @@
 bundle:
-  name: lakehouse-sismico_revisado
+  name: lakehouse-sismico_revisado_x
 
 resources:
   jobs:
-    pipeline_terremotos_revisado:
-      name: pipeline_terremotos_revisado
+    pipeline_terremotos_revisado_x:
+      name: pipeline_terremotos_revisado_x
       max_concurrent_runs: 1
       parameters:
         - name: ano
