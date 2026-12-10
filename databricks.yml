@@ -3,8 +3,8 @@ bundle:
 
 resources:
   jobs:
-    pipeline_terremotos:
-      name: pipeline_terremotos
+    pipeline_terremotos_revisado:
+      name: pipeline_terremotos_revisado
       max_concurrent_runs: 1
       parameters:
         - name: ano
